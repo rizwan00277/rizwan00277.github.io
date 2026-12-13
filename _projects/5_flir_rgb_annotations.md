@@ -33,6 +33,6 @@ category: computer vision
 - Evaluated **eleven YOLO configurations** in both modalities with three seeds each (66 training runs).
 - Proposed **MaxSPD-YOLO11n**, which adds higher-resolution detection heads, space-to-depth downsampling and a MaxViT block. On our splits it improved small-object AP over YOLO11n (31.5% to 36.0% in RGB) with fewer parameters; details are in the manuscript under review.
 
-**Status.** Paper submitted to ICCII 2026: "A Paired RGB-Thermal Benchmark and the MaxSPD-YOLO Detector for Small Road-User Detection" (under review).
+**Status.** Paper submitted to ICIT 2027: "A Paired RGB-Thermal Benchmark and the MaxSPD-YOLO Detector for Small Road-User Detection" (under review).
 
 **Stack.** PyTorch · Ultralytics YOLO · Python

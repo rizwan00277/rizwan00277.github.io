@@ -13,7 +13,7 @@ category: applied vision
   </div>
 </div>
 <div class="caption">
-  System architecture (Fig. 1 of the ICACS 2027 submission): two camera threads and the main tracker thread.
+  System architecture (Fig. 1 of the ICACS 2027 paper): two camera threads and the main tracker thread.
 </div>
 
 <div class="row justify-content-sm-center">
@@ -34,6 +34,6 @@ category: applied vision
 - A cross-camera tracker uses **Hungarian assignment** to fuse detections and keep a stable identity for each robot (fixed-roster mode).
 - A **PyQt5 GUI** with zoom and pan shows live tracks at up to **60 FPS**. Ground-plane error is roughly **0–0.35 m**.
 
-**Status.** Paper submitted to ICACS 2027: "Marker-Free Infrastructure-Based Localization of Multiple Ground Robots with Two Stereo Depth Cameras" (under review).
+**Status.** Paper accepted at ICACS 2027: "Marker-Free Infrastructure-Based Localization of Multiple Ground Robots with Two Stereo Depth Cameras" (to be presented).
 
 **Stack.** Python · ZED SDK · YOLO · OpenCV · PyQt5 · ROS 2
