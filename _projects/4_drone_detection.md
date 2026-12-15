@@ -31,7 +31,7 @@ category: computer vision
 
 - **MS thesis (PIEAS):** modified the **YOLOv8** architecture to retain fine spatial detail for small targets.
 - Explored and ablated blocks such as **CBAM**, **GAM**, **MaxViT**, **Involution**, **SPD-Conv**, **SCDown** and **RepC3** across YOLOv8 to YOLO26-style models.
-- **SD-YOLO** (journal article under review): one stage-wise module path applied to **YOLOv8n, YOLO11n and YOLO26n** on a video-disjoint Drone-vs-Bird benchmark (46 unseen test videos). The validation-selected configuration raised test mAP50–95 of YOLO11n and YOLO26n by 26% and 35% with 11–12% fewer parameters, while the gain for YOLOv8n was not clearly established. Module effects differed between YOLO generations, which suggests re-validating such modules for each release.
+- **SD-YOLO** (journal manuscript, ready for submission): one stage-wise module path applied to **YOLOv8n, YOLO11n and YOLO26n** on a video-disjoint Drone-vs-Bird benchmark (46 unseen test videos). The validation-selected configuration raised test mAP50–95 of YOLO11n and YOLO26n by 26% and 35% with 11–12% fewer parameters, while the gain for YOLOv8n was not clearly established. Module effects differed between YOLO generations, which suggests re-validating such modules for each release.
 - **Project page with tracking videos:** [rizwan00277.github.io/sd-yolo](https://rizwan00277.github.io/sd-yolo/)
 
 **Stack.** PyTorch · Ultralytics YOLO · ByteTrack · Python

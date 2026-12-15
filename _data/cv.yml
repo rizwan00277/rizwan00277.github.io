@@ -30,7 +30,7 @@ cv:
         end_date: 2024-10-01
         score: "CGPA: 3.8/4.0 — Gold Medalist"
         highlights:
-          - "Thesis: Improving the YOLOv8 architecture for the detection of small and distant drones (CIS-YOLOv8: CBAM, Involution and an additional small-object detection head); later extended in the SD-YOLO journal manuscript (under review)"
+          - "Thesis: Improving the YOLOv8 architecture for the detection of small and distant drones (CIS-YOLOv8: CBAM, Involution and an additional small-object detection head); later extended in the SD-YOLO journal manuscript (ready for submission)"
           - "Advisor: Dr. Asifullah Khan"
 
       - institution: Government College University (GCU)
